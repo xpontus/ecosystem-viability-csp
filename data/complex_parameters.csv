@@ -1,0 +1,17 @@
+actor_id,parameter,min_value,max_value,special
+ev1,invest,3.0,8.0,
+ev1,operating,0.5,2.0,
+ev1,profit_min,0.0,0.0,constraint
+ev2,invest,2.5,7.0,
+ev2,operating,0.4,1.8,
+ev2,profit_min,0.0,0.0,constraint
+agg1,invest,1.0,4.0,
+agg1,operating,0.2,1.0,
+agg1,profit_min,0.0,0.0,constraint
+agg2,invest,1.2,5.0,
+agg2,operating,0.3,1.3,
+agg2,profit_min,0.0,0.0,constraint
+need1,invest,0.0,3.0,
+need1,operating,0.0,1.5,
+need1,min_quantity,12.0,12.0,constraint
+need1,profit_min,-1000000.0,-1000000.0,constraint

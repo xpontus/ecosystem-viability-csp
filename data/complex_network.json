@@ -1,0 +1,66 @@
+{
+  "actors": [
+    {
+      "id": "ev1",
+      "type": "EV"
+    },
+    {
+      "id": "ev2", 
+      "type": "EV"
+    },
+    {
+      "id": "agg1",
+      "type": "Aggregator"
+    },
+    {
+      "id": "agg2",
+      "type": "Aggregator"
+    },
+    {
+      "id": "need1",
+      "type": "Need"
+    }
+  ],
+  "flows": [
+    {
+      "from": "ev1",
+      "to": "agg1", 
+      "type": "energy"
+    },
+    {
+      "from": "ev2",
+      "to": "agg2",
+      "type": "energy"
+    },
+    {
+      "from": "agg1",
+      "to": "need1",
+      "type": "energy"
+    },
+    {
+      "from": "agg2", 
+      "to": "need1",
+      "type": "energy"
+    },
+    {
+      "from": "need1",
+      "to": "agg1",
+      "type": "payment"
+    },
+    {
+      "from": "need1",
+      "to": "agg2",
+      "type": "payment"
+    },
+    {
+      "from": "agg1",
+      "to": "ev1",
+      "type": "payment"
+    },
+    {
+      "from": "agg2",
+      "to": "ev2", 
+      "type": "payment"
+    }
+  ]
+}

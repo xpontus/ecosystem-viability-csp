@@ -1,0 +1,38 @@
+{
+  "actors": [
+    {
+      "id": "ev1",
+      "type": "EV"
+    },
+    {
+      "id": "agg1",
+      "type": "Aggregator"
+    },
+    {
+      "id": "need1",
+      "type": "Need"
+    }
+  ],
+  "flows": [
+    {
+      "from": "ev1",
+      "to": "agg1",
+      "type": "energy"
+    },
+    {
+      "from": "agg1",
+      "to": "need1",
+      "type": "energy"
+    },
+    {
+      "from": "need1",
+      "to": "agg1",
+      "type": "payment"
+    },
+    {
+      "from": "agg1",
+      "to": "ev1",
+      "type": "payment"
+    }
+  ]
+}
