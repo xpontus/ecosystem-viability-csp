@@ -78,23 +78,6 @@ need1,agg1,payment
 agg1,ev1,payment
 ```
 
-## Actor Types
-
-### EV (Electric Vehicle)
-- **Parameters**: `invest` (investment cost), `operating` (operating cost)
-- **Constraints**: `profit_min` (minimum profit requirement)
-- **Behavior**: Can provide energy, requires payment
-
-### Aggregator
-- **Parameters**: `invest`, `operating` 
-- **Constraints**: `profit_min`
-- **Behavior**: Intermediary between EVs and needs
-
-### Need
-- **Parameters**: `invest`, `operating`
-- **Constraints**: `min_quantity` (minimum energy requirement), `profit_min`
-- **Behavior**: Requires energy, provides payment
-
 ## Technical Details
 
 ### CSP Formulation
@@ -125,9 +108,6 @@ The framework automatically generates:
   - Parameter files (`*.csv`)
   - See [data/README.md](data/README.md) for details
 
-### Old/Archive Code
-- `old/` - Original UC1 V2G model (archived for reference)
-  - Includes old test runner (`test_legacy.py`)
 
 ## Usage Examples
 
@@ -172,22 +152,3 @@ def generate_custom_constraints(self) -> List[LinearConstraint]:
     # Add domain-specific constraints
     pass
 ```
-
-## Comparison with Original UC1
-
-| Aspect | Original UC1 | Generalized Framework |
-|--------|--------------|----------------------|
-| Actors | Fixed 3 actors | Configurable N actors |
-| Parameters | Hardcoded | File-based |
-| Topology | Fixed network | Configurable flows |
-| Extensibility | Limited | High |
-| Input Format | Python code | JSON/CSV files |
-
-## Future Enhancements
-
-- [ ] Full DrawIO XML parser
-- [ ] Web interface for network design
-- [ ] Optimization objectives (beyond feasibility)
-- [ ] Uncertainty modeling
-- [ ] Real-time parameter updates
-- [ ] Multi-objective analysis
